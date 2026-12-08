@@ -6,6 +6,16 @@
 
 *English summary: see [English](#english) below.*
 
+## In het kort
+
+**Wat is een skill?** Een soort spiekbriefje voor een AI-assistent zoals Claude. Hierin staat het IT landschap voor energiehubs. De assistent weet dan precies wat erin staat en hoeft niet te gokken.
+
+**Hoe werk je ermee?** Download het bestand `it-landschap-energiehubs.skill` bij [Releases](../../releases/latest) en zet het in Claude, bij Instellingen › Skills. Daarna stel je gewoon je vraag, bijvoorbeeld *"Welke gegevens moeten wij met de netbeheerder delen?"* Claude pakt het spiekbriefje er zelf bij.
+
+**Wat heb je eraan?** Antwoorden die kloppen met wat op energiehubs.nl staat, met de juiste activiteit, IT tool en link erbij. Je hoeft niet zelf alles door te lezen. En de skill is openbaar: iedereen mag hem gebruiken.
+
+**Werkt het ook in ChatGPT?** Ja, als je een zakelijk abonnement hebt (Business, Enterprise of Edu): ChatGPT gebruikt hetzelfde soort skills. Zie [Installeren](#installeren).
+
 Het [IT landschap voor energiehubs](https://energiehubs.nl/digitaal/it-landschap) van het Kennisplatform Energiehubs, als skill voor [Claude](https://claude.ai). Het IT landschap zet alle digitale stappen op een rij die nodig zijn om een energiehub op te zetten en te laten draaien. Met deze skill kent Claude ze allemaal: wie wat doet, wat eraan voorafgaat, welke gegevens je met de netbeheerder uitwisselt en welke IT tools je gebruikt. Je kunt dan bijvoorbeeld vragen:
 
 - *"Welke gegevens wisselen wij als GTO uit met de netbeheerder, en in welk formaat?"*
@@ -38,6 +48,8 @@ Versie 1.5 van het IT landschap, zoals het op 8 december 2026 op energiehubs.nl 
 Download `it-landschap-energiehubs.skill` bij de nieuwste [release](../../releases/latest).
 
 **Claude (web en desktop-app).** Ga naar Instellingen, onderdeel Skills, en upload het bestand. Zie je die optie niet, dan staan skills voor jouw account nog uit; in een organisatie regelt de beheerder dat.
+
+**ChatGPT.** Skills werken ook in ChatGPT, voorlopig alleen bij Business, Enterprise, Healthcare en Edu. Kies in ChatGPT bij Skills voor toevoegen en upload vanaf je computer (zie de [uitleg van OpenAI](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)). Een `.skill`-bestand is een zip; hernoem het zo nodig naar `it-landschap-energiehubs.zip`. Wij hebben de skill vooral in Claude getest.
 
 **Claude Code.** Zet de map `it-landschap-energiehubs/` in je skills-map:
 
@@ -134,7 +146,7 @@ An energy hub is a group of businesses, often on a business park, that share gri
 
 **Example questions.** "Which data do we exchange with the grid operator as a GTO, and in which format?" · "What does the operator do once the hub is running?" · "What is the difference between S2, EEBus and ModBus?"
 
-**Installation.** Download `it-landschap-energiehubs.skill` from the latest [release](../../releases/latest). In Claude (web or desktop app), upload it under Settings → Skills. In Claude Code, copy the folder `it-landschap-energiehubs/` to `~/.claude/skills/`.
+**Installation.** Download `it-landschap-energiehubs.skill` from the latest [release](../../releases/latest). In Claude (web or desktop app), upload it under Settings → Skills. In Claude Code, copy the folder `it-landschap-energiehubs/` to `~/.claude/skills/`. ChatGPT supports the same skill format on Business, Enterprise, Healthcare and Edu plans: upload it under Skills (rename the file to `.zip` if needed). We have mainly tested the skill in Claude.
 
 **Please note.** The skill is a snapshot. Many IT building blocks are still being developed and arrangements differ per grid operator, so [energiehubs.nl/digitaal/it-landschap](https://energiehubs.nl/digitaal/it-landschap) is always leading. Claude can make mistakes: check important decisions with your grid operator, supplier or advisor. Feedback is welcome at [info@energiehubs.nl](mailto:info@energiehubs.nl).
 
